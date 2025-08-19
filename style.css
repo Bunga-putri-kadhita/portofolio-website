@@ -1,0 +1,408 @@
+* {
+  text-decoration: none;
+  margin: 0%;
+  padding: 0%;
+  align-items: stretch;
+}
+
+body {
+  margin: 0%;
+  padding: 0%;
+  font-family: "Times New Roman", Times, serif;
+  background-color: #fff7d1;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  height: 60px;
+  background-color: #ffb0b0;
+  align-items: center;
+}
+
+.logo p {
+  color: rgb(0, 0, 0);
+  justify-content: center;
+  padding-left: 10%;
+  align-items: center;
+  position: relative;
+  top: 22px;
+  font-size: 20px;
+}
+
+.menu ul {
+  justify-content: right;
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  padding-right: 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+.menu ul li a {
+  color: #000000;
+  list-style-type: none;
+}
+
+
+/* PERKENALAN */
+.about {
+  font-size: 20px;
+  position: relative;
+  left: 50px;
+  position: relative;
+  top: 20px;
+}
+
+.name h2 {
+  font-size: 30px;
+  position: relative;
+  left: 47px;
+  color: #ffb0b0;
+}
+
+.jurusan h1 {
+  font-size: 60px;
+  position: relative;
+  left: 95px;
+  bottom: 10px;
+  color: #ffd09b;
+}
+
+.student h1 {
+  font-size: 60px;
+  position: relative;
+  left: 150px;
+  color: #ffd09b;
+  position: relative;
+  bottom: 10px;
+}
+
+.im p {
+  font-size: 25px;
+  position: relative;
+  left: 45px;
+  position: relative;
+  top: 5px;
+  justify-items: left;
+}
+
+.button {
+  font-size: 25px;
+  font-weight: bold;
+  left: 85px;
+  position: relative;
+  top: 35px;
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid #ffd09b;
+  color: #ffd09b;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: bold;
+  background: none;
+  cursor: pointer;
+}
+
+.button a {
+  color: #ffd09b;
+}
+
+.button:hover {
+  opacity: 50%;
+}
+
+.aku img {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  background-color: #fff2d4;
+  width: 245px;
+  height: 350px;
+  border: 4px solid #ffcd94;
+  border-radius: 15px;
+  box-sizing: border-box;
+  padding: 20px;
+  position: relative;
+  left: 75%;
+  bottom: 300px;
+}
+
+/* Section My Skill */
+#my-skill {
+  background-color: #f8bfbf;
+  padding: 55px;
+  text-align: center;
+  position: relative;
+  bottom: 200px;
+  justify-content: center;
+}
+
+#my-skill h2 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 24px;
+  margin-bottom: 15px;
+  margin-top: -30px;
+}
+
+.skill-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 70px;
+
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  position: relative;
+  bottom: 100px;
+}
+
+.container-2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  position: relative;
+  bottom: 70px;
+}
+
+.skill-item {
+  background-color: #d99b9b; /* Warna latar belakang kotak skill */
+  padding: 20px;
+  border-radius: 18px;
+  box-shadow: 0 8px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+  position: relative;
+  top: 100px;
+}
+
+.skill-item:hover {
+  transform: translateY(-5px);
+}
+
+.skill-item img {
+  width: 60px; /* Ukuran ikon */
+  height: 60px;
+}
+
+/* projekk */
+.projek {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 24px;
+  margin-bottom: 20px;
+  justify-self: center;
+  position: relative;
+  bottom: 130px;
+}
+
+.penjelas-projek {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 24px;
+  margin-bottom: 20px;
+  justify-self: center;
+  position: relative;
+  bottom: 130px;
+}
+
+.projek1 {
+  width: 80%;
+  margin: 50px auto;
+  text-align: center;
+  position: relative;
+  bottom: 95px;
+}
+
+h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #000;
+}
+
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+  top: 40px;
+}
+
+.images1 {
+  background-color: #ffc9c9;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  bottom: 50px;
+}
+
+.project-image {
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.description {
+  text-align: left;
+  max-width: 500px;
+  position: relative;
+  right: 110px;
+  bottom: 10px;
+}
+
+.description h2 {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #000;
+}
+
+.description p {
+  font-size: 1em;
+  line-height: 1.6;
+  color: #333;
+}
+
+.projek2 {
+  width: 80%;
+  margin: 50px auto;
+  text-align: center;
+  position: relative;
+  bottom: 95px;
+}
+
+.projek3 {
+  width: 80%;
+  margin: 50px auto;
+  text-align: center;
+  position: relative;
+  bottom: 95px;
+}
+
+/**KONTAK**/
+.form-container {
+  background-color: #ffcd94; /* Warna latar belakang form */
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 900px;
+  width: 100%;
+  position: relative;
+  left: 250px;
+}
+
+.form-container .form-fields {
+  flex: 1;
+  margin-right: 30px;
+}
+
+.form-container .form-fields input,
+.form-container .form-fields textarea {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 30px;
+  background-color: #ffcd94;
+  color: #ffffff;
+  font-size: 1rem;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3),
+    -5px -5px 10px rgba(255, 255, 255, 0.1);
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.form-container .form-fields input::placeholder,
+.form-container .form-fields textarea::placeholder {
+  color: #00000049
+}
+
+.form-container .form-fields input:focus,
+.form-container .form-fields textarea:focus {
+  transform: translateY(-2px);
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.4),
+    -5px -5px 15px rgba(255, 255, 255, 0.15);
+}
+
+.form-container .illustration {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form-container .illustration img {
+  max-width: 100%;
+  border-radius: 20px;
+}
+
+button {
+  width: 100%;
+  padding: 5px;
+  color: #00000057;
+  background-color: #fff7d1;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover {
+  opacity: 50%;
+}
+/*footer*/
+footer {
+  background-color: #ffc2c2;
+  text-align: center;
+  padding: 20px;
+}
+
+.footer {
+  max-width: 600px;
+  margin: auto;
+}
+
+.lets {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.icon img {
+  width: 45px;
+  height: 45px;
+  transition: transform 0.3s;
+}
+
+.icon img:hover {
+  transform: scale(1.2);
+}
+
+.watermark {
+  font-size: 15px;
+  color: white;
+}
+
+@media screen and (max-width: 830px) {
+  
+
+}
